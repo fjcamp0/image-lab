@@ -1,0 +1,5 @@
+# Reports downloaded from a test run of the app, for inspection only.
+dummyreports/
+
+# Build metadata written by an editable install.
+*.egg-info/

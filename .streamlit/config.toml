@@ -1,0 +1,66 @@
+# BCMaterials visual identity (colours from the official palette: dark blue
+# #0D52A0, light blue #009CDE, orange #FABA63, cool greys #747373 #C4C4C4 #F4F4F4;
+# Maven Pro for headings, Open Sans for text, both SIL OFL, shipped in static/fonts).
+
+[server]
+enableStaticServing = true
+# The launchers start the app from a terminal; skip Streamlit's first-run email prompt there.
+showEmailPrompt = false
+# Uploaded images stay on this machine: listen on loopback only, not on the LAN.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Hides Streamlit's Deploy button and developer menu entries (REVIEW.md, V7).
+toolbarMode = "minimal"
+
+[theme]
+# Light only: both logos are dark ink on transparent background.
+base = "light"
+primaryColor = "#0D52A0"
+linkColor = "#009CDE"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F4F4"
+textColor = "#2E2E2E"
+borderColor = "#C4C4C4"
+baseRadius = "0.4rem"
+font = "Open Sans, sans-serif"
+headingFont = "Maven Pro, sans-serif"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+chartCategoricalColors = ["#0D52A0", "#009CDE", "#FABA63", "#747373", "#C4C4C4"]
+
+[[theme.fontFaces]]
+family = "Open Sans"
+url = "app/static/fonts/OpenSans-Regular.ttf"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Open Sans"
+url = "app/static/fonts/OpenSans-Italic.ttf"
+weight = 400
+style = "italic"
+
+[[theme.fontFaces]]
+family = "Open Sans"
+url = "app/static/fonts/OpenSans-SemiBold.ttf"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Open Sans"
+url = "app/static/fonts/OpenSans-Bold.ttf"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Maven Pro"
+url = "app/static/fonts/MavenPro-SemiBold.ttf"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Maven Pro"
+url = "app/static/fonts/MavenPro-Bold.ttf"
+weight = 700
+
+[theme.sidebar]
+backgroundColor = "#F4F4F4"
