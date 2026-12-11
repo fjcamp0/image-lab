@@ -146,6 +146,15 @@ extracted tables) are on Zenodo: https://doi.org/10.5281/zenodo.23212497
 }
 ```
 
+## Funding
+
+The work behind image-lab and its paper was funded by the IKUR Strategy, under the
+collaboration agreement between the Ikerbasque Foundation and the University of the Basque
+Country (UPV/EHU), on behalf of the Department of Education of the Basque Government; by the
+European Union's Horizon Europe MSCA Doctoral Network (ECLECTIC project, Grant Agreement
+101119951); by the Spanish Ministry of Science and Innovation (grant PID2023-148218OB-C21); and by the Basque Government's Elkartek
+programme (GREENCHIP project, KK-2026/00078; PRISMA 2 project, KK-2026/00034).
+
 ## Data and licence
 
 The bundled camera sensitivities are from Tominaga, Nishi and Ohtera, *Sensors*
