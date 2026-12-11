@@ -1,8 +1,5 @@
 # image-lab
 
-<p><img src="assets/funding/MICIU_Cofinanciado_AEI.png" alt="Logos of the Ministerio de Ciencia, Innovación y Universidades, Cofinanciado por la Unión Europea, and of the Agencia Estatal de Investigación" width="420"><br>
-<sub>Grant PID2023-148218OB-C21 funded by MICIU/AEI/10.13039/501100011033 and by ERDF/EU.</sub></p>
-
 Beer-Lambert colorimetry from camera images, with a Streamlit interface. You
 photograph a blank and a series of standards, and image-lab gives you per-channel
 absorbances, calibration lines with LOD and LOQ, and concentrations for unknown
@@ -149,17 +146,6 @@ extracted tables) are on Zenodo: https://doi.org/10.5281/zenodo.23212497
 }
 ```
 
-## Funding
-
-Grant PID2023-148218OB-C21 funded by MICIU/AEI/10.13039/501100011033 and by ERDF/EU.
-
-The work behind image-lab and its paper was also funded by the IKUR Strategy, under the
-collaboration agreement between the Ikerbasque Foundation and the University of the Basque
-Country (UPV/EHU), on behalf of the Department of Education of the Basque Government; by the
-European Union's Horizon Europe MSCA Doctoral Network (ECLECTIC project, Grant Agreement
-101119951); and by the Basque Government's Elkartek programme (GREENCHIP project, KK-2026/00078;
-PRISMA 2 project, KK-2026/00034).
-
 ## Data and licence
 
 The bundled camera sensitivities are from Tominaga, Nishi and Ohtera, *Sensors*
@@ -171,3 +157,15 @@ The code is released under the Apache License 2.0 (`LICENSE`). The fonts in
 `static/fonts/` are under the SIL Open Font License. The logos in `assets/`
 are trademarks of their owners and are not covered by the Apache licence; see
 `assets/README.md`.
+
+## Funding
+
+<p><img src="assets/funding/MICIU_Cofinanciado_AEI.png" alt="Logos of the Ministerio de Ciencia, Innovación y Universidades, Cofinanciado por la Unión Europea, and of the Agencia Estatal de Investigación" width="420"><br>
+<sub>Grant PID2023-148218OB-C21 funded by MICIU/AEI/10.13039/501100011033 and by ERDF/EU.</sub></p>
+
+The work behind image-lab and its paper was also funded by the IKUR Strategy, under the
+collaboration agreement between the Ikerbasque Foundation and the University of the Basque
+Country (UPV/EHU), on behalf of the Department of Education of the Basque Government; by the
+European Union's Horizon Europe MSCA Doctoral Network (ECLECTIC project, Grant Agreement
+101119951); and by the Basque Government's Elkartek programme (GREENCHIP project, KK-2026/00078;
+PRISMA 2 project, KK-2026/00034).
