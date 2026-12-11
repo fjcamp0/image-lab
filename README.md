@@ -19,7 +19,7 @@ the core now differs.
 
 ## Install
 
-You need Python 3.10 or newer and [uv](https://docs.astral.sh/uv/).
+You need Python 3.11 or newer and [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync --extra test        # creates .venv with the exact versions in uv.lock
