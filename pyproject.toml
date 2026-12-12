@@ -1,6 +1,6 @@
 [project]
 name = "image-lab"
-version = "0.1.0"
+version = "0.1.1"
 description = "Beer-Lambert colorimetry from camera images (RAW or JPEG/PNG/TIFF), with a Streamlit interface"
 readme = "README.md"
 license = { text = "Apache-2.0" }
