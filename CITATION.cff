@@ -11,6 +11,11 @@ authors:
     orcid: "https://orcid.org/0000-0002-3637-5782"
     affiliation: "BCMaterials, Basque Center for Materials, Applications and Nanostructures"
 repository-code: "https://github.com/fjcamp0/image-lab"
+doi: "10.5281/zenodo.25124560"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25124561"
+    description: "Version 0.1.1 on Zenodo"
 references:
   - type: dataset
     title: "Data for: Beyond RAW: The Beer-Lambert-Bayer Integral and Channel-Ratio Correction in Smartphone Transmission Colorimetry"

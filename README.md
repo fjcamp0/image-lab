@@ -1,5 +1,7 @@
 # image-lab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25124560.svg)](https://doi.org/10.5281/zenodo.25124560)
+
 Beer-Lambert colorimetry from camera images, with a Streamlit interface. You
 photograph a blank and a series of standards, and image-lab gives you per-channel
 absorbances, calibration lines with LOD and LOQ, and concentrations for unknown
@@ -145,6 +147,23 @@ extracted tables) are on Zenodo: https://doi.org/10.5281/zenodo.23212497
   note    = {Accepted for publication}
 }
 ```
+
+and, for the software itself:
+
+```bibtex
+@software{delcampo_imagelab_2026,
+  author    = {del Campo, Francisco Javier},
+  title     = {image-lab: Beer-Lambert colorimetry from camera images},
+  year      = {2026},
+  version   = {0.1.1},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25124561},
+  url       = {https://github.com/fjcamp0/image-lab},
+  license   = {Apache-2.0}
+}
+```
+
+The software is archived on Zenodo: https://doi.org/10.5281/zenodo.25124560 (all versions; this DOI always resolves to the latest). Version 0.1.1 is https://doi.org/10.5281/zenodo.25124561.
 
 ## Data and licence
 
