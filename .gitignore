@@ -3,3 +3,7 @@ dummyreports/
 
 # Build metadata written by an editable install.
 *.egg-info/
+
+# Python bytecode caches.
+__pycache__/
+*.pyc
